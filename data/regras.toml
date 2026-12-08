@@ -1,0 +1,29 @@
+# Regras para a planilha de exemplo (experimento FICTÍCIO de germinação de sementes).
+# Um bloco [colunas.NOME] por coluna da planilha.
+
+[colunas.id_amostra]
+tipo = "texto"
+obrigatoria = true
+unica = true          # não pode repetir
+
+[colunas.grupo]
+tipo = "texto"
+obrigatoria = true
+
+[colunas.gene]
+tipo = "texto"
+
+[colunas.ph]
+tipo = "numero"
+obrigatoria = true
+min = 0
+max = 14
+
+[colunas.peso_g]
+tipo = "numero"
+min = 0
+
+# Procura valores muito distantes do restante, separando por grupo
+[outliers]
+coluna = "peso_g"
+agrupar_por = "grupo"

@@ -1,0 +1,17 @@
+id_amostra;grupo;gene;ph;peso_g
+A01;controle;TP53;6,5;1,20
+A02;controle;BRCA1;6,6;1,25
+A03;controle;2-Sep;6,4;1,18
+A04;controle;MYC;6,7;1,22
+A05;controle;EGFR;6,5;1,19
+A06;controle;1-Mar;45;1,24
+A07;tratamento;TP53;5,9;1,60
+A08;tratamento;BRCA1;5,8;1,58
+A09;tratamento;MYC;5,9;1.62
+A10;tratamento;EGFR;6,0;1,55
+A11;tratamento;TP53;5,7;abc
+A12;tratamento;BRCA1;;1,61
+A12;tratamento;MYC;5,8;1,59
+A13;tratamento;EGFR;5,9;9,80
+A14;controle;TP53;6,6;1,21
+A15;controle;BRCA1;6,5;1,23
